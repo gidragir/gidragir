@@ -14,6 +14,8 @@
   <a href="https://t.me/gidragir"><img src="https://img.shields.io/badge/chat-@gidragir-8caaee?style=flat-square&logo=telegram&logoColor=303446&labelColor=303446" height="20" alt="Telegram" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/ilya-balter-02427723a"><img src="https://img.shields.io/badge/connect-ilya--balter-ca9ee6?style=flat-square&logo=linkedin&logoColor=303446&labelColor=303446" height="20" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://ko-fi.com/T5L12CKUMY"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="20" alt="ko-fi" /></a>
 </p>
 
 </div>
